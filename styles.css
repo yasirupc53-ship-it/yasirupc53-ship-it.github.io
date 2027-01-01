@@ -231,3 +231,10 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .details-grid li {
     margin-bottom: 5px;
 }
+/* Increase only academic details body text */
+.academic-details .details-grid ul,
+.academic-details .details-grid li,
+.academic-details .details-grid p {
+    font-size: 20px !important;
+    line-height: 1.7 !important;
+}
