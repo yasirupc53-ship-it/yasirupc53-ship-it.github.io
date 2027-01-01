@@ -238,3 +238,13 @@ h1, h2, h3, p, dl, dd { margin: 0; }
     font-size: 20px !important;
     line-height: 1.7 !important;
 }
+/* Education section typography */
+.education-grid article p {
+    font-size: 20px !important;
+    color: #132740 !important;
+}
+
+.education-grid article p.date {
+    font-size: 18px !important;
+    color: #927638 !important;
+}
