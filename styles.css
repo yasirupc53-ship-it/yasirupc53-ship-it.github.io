@@ -210,3 +210,24 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+/* Additional academic information typography */
+.academic-details summary {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.details-grid h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.details-grid li,
+.details-grid p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.details-grid li {
+    margin-bottom: 5px;
+}
